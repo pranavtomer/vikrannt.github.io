@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects - vikrant.com</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+background:#111;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.projects{
+padding:100px 20px;
+text-align:center;
+}
+
+.project-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+width:250px;
+background:#111;
+border-radius:10px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.card img{
+width:100%;
+}
+
+.card:hover{
+transform:scale(1.08);
+}
+
+.card p{
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">vikrant.com</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+</nav>
+
+</header>
+
+<section class="projects">
+
+<h1>My Projects</h1>
+
+<div class="project-container">
+
+<div class="card">
+<img src="https://picsum.photos/300/200?1">
+<p>Portfolio Website</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?2">
+<p>AI Project</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?3">
+<p>Fitness Website</p>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
